@@ -23,7 +23,7 @@
     * 监听器
       *  [监听器管理]( ulb/alb/guide/listeners/manage-listeners.md )
       *  [服务节点]( ulb/alb/guide/listeners/manage-node.md )
-      *  [内容转发]( ulb/alb/guide/listeners/forwarding.md )
+      *  [转发规则]( ulb/alb/guide/listeners/forwarding.md )
       *  [监听证书]( ulb/alb/guide/listeners/certificates.md )
     * 安全管理
       *  [TLS安全策略]( ulb/alb/guide/security-management/tls-security-policies.md )
