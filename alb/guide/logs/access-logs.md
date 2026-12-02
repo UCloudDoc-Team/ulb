@@ -23,7 +23,7 @@ ALB通常作为业务的首要访问入口，承载着庞大的访问请求流�
 | ElasticSearch | 输入ES的IP及端口，支持输入多个IP和端口        |                                                              |
 | Logstash      | 输入ES的IP及端口，支持输入多个IP和端口        |                                                              |
 | Kafka         | 输入ES的IP及端口和Topic，支持输入多个IP和端口 |                                                              |
-| ULogService   | 选择创建的主题和令牌                          |                                                              |
+| ULogService   | 选择创建的日志集和日志主题                    |                                                              |
 
 1. 开启自定义日志，支持自定义日志格式和日志内容。
 
